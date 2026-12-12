@@ -33,12 +33,12 @@ footer{color:var(--mut);margin-top:56px;border-top:1px solid #2a2a38;padding-top
 <h1>El look correcto, en la escena correcta.</h1>
 <p class="lead">Raccord ordena maquillaje, peluquería y FX por personaje, escena, día de ficción y look. Sin buscar fotos entre cientos de imágenes. Sin notas sueltas. También sin conexión en el set.</p>
 <div class="actions">
-<a class="btn" href="mailto:rolmovel@gmail.com?subject=Quiero%20el%20piloto%20de%20Raccord">Quiero el piloto</a>
+<a class="btn" href="mailto:rolmovel@gmail.com?subject=Quiero%20Raccord">Quiero Raccord</a>
 <a class="btn ghost" href="https://raccord-nine.vercel.app/">Probar la demo</a>
 </div>
-<p class="small">Busco 3 equipos para probarlo en un rodaje real.</p>
+<p class="small">Se instala en Android e iPhone sin pasar por las tiendas.</p>
 </div>
-<video id="demo-video" controls playsinline preload="metadata"></video>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="raccord-45s.mp4"></video>
 </section>
 <section class="grid">
 <article class="card"><div class="dot"></div><h3>Personaje y evolución</h3><p>Cada look, foto de raccord y nota queda junto a su escena y día de ficción.</p></article>
@@ -50,33 +50,18 @@ footer{color:var(--mut);margin-top:56px;border-top:1px solid #2a2a38;padding-top
 </section>
 <section class="pilot">
 <div>
-<div class="kicker">Piloto real</div>
-<h2>Lo dejo funcionando para tu próximo rodaje</h2>
+<div class="kicker">Precios claros</div>
+<h2>Dos formas de trabajar, sin letra pequeña</h2>
 <ul>
-<li>Carga inicial de personajes, escenas y días de ficción.</li>
-<li>Looks, fotos de raccord, herencia entre escenas y cambios urgentes.</li>
-<li>Acompañamiento durante el piloto y ajustes según tu equipo.</li>
+<li><strong>Instalación propia: 750 € pago único.</strong> La app queda instalada solo para tu equipo, en tus cuentas. Los gastos de infraestructura corren de tu parte: unos 20-45 USD/mes en servicios estándar. Incluye adaptación a tu flujo, carga inicial, formación breve y 60 días de garantía. Al terminar te entrego todo: código, documentación y tus datos, para que lo pueda mantener cualquier técnico sin depender de mí.</li>
+<li><strong>Servicio mensual: 49 €/mes por equipo, sin pago inicial.</strong> Infraestructura incluida, yo me encargo de que funcione, de las copias y del soporte. Incluye 1 producción activa, hasta 10 usuarios y 50 GB de fotos en total, activa y archivo. Producción activa extra: 29 €/mes. Ampliación de espacio: 5 €/mes por cada 50 GB. Sin permanencia: si dejas de usarlo, dejas de pagar y te entrego tus datos.</li>
 </ul>
 </div>
 <div>
-<div class="price">290 €</div>
-<p class="small">Descontables de la implantación completa, desde 750 € según tamaño del equipo y adaptaciones.</p>
-<a class="btn" href="mailto:rolmovel@gmail.com?subject=Quiero%20el%20piloto%20de%20Raccord">Reservar piloto</a>
+<div class="price">49 €/mes</div>
+<p class="small">o 750 € pago único en tus cuentas. Tú eliges dependencia o comodidad.</p>
+<a class="btn" href="mailto:rolmovel@gmail.com?subject=Quiero%20Raccord">Quiero Raccord</a>
 </div>
 </section>
 <footer>Raccord — continuidad de maquillaje, peluquería y FX para cine y televisión.</footer>
-</main>
-<script>
-async function blobUrl(path,type){
-  const text=(await (await fetch(path)).text()).replace(/\s/g,'');
-  const bin=atob(text); const bytes=new Uint8Array(bin.length);
-  for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
-  return URL.createObjectURL(new Blob([bytes],{type}));
-}
-(async()=>{
-  const v=document.getElementById('demo-video');
-  v.poster=await blobUrl('assets/poster.b64','image/jpeg');
-  v.src=await blobUrl('assets/video.b64','video/mp4');
-})();
-</script>
-</body></html>
+</main></body></html>
