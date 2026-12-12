@@ -38,7 +38,7 @@ footer{color:var(--mut);margin-top:56px;border-top:1px solid #2a2a38;padding-top
 </div>
 <p class="small">Se instala en Android e iPhone sin pasar por las tiendas.</p>
 </div>
-<video controls playsinline preload="metadata" poster="poster.jpg" src="raccord-45s.mp4"></video>
+<video id="raccord-video" controls playsinline preload="metadata"></video>
 </section>
 <section class="grid">
 <article class="card"><div class="dot"></div><h3>Personaje y evolución</h3><p>Cada look, foto de raccord y nota queda junto a su escena y día de ficción.</p></article>
@@ -64,4 +64,7 @@ footer{color:var(--mut);margin-top:56px;border-top:1px solid #2a2a38;padding-top
 </div>
 </section>
 <footer>Raccord — continuidad de maquillaje, peluquería y FX para cine y televisión.</footer>
+<script>
+(async()=>{try{const v=document.getElementById('raccord-video');const [poster,video]=await Promise.all([fetch('assets/poster.b64').then(r=>r.text()),fetch('assets/video.b64').then(r=>r.text())]);v.poster='data:image/jpeg;base64,'+poster.trim();v.src='data:video/mp4;base64,'+video.trim();}catch(e){console.error(e);}})();
+</script>
 </main></body></html>
